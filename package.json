@@ -1,0 +1,43 @@
+{
+  "name": "mission-iit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "postinstall": "prisma generate",
+    "test": "node --test tests/routine.test.ts tests/production.test.ts tests/countdown.test.ts tests/security.test.ts tests/roadmap.test.ts",
+    "typecheck": "tsc --noEmit",
+    "db:deploy": "prisma migrate deploy"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.10.10",
+    "@neon/config": "^1.14.20",
+    "@neon/env": "^2.1.23",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.0.0",
+    "lucide-react": "^0.577.0",
+    "motion": "^12.0.0",
+    "next": "^16.0.0",
+    "pg": "^8.16.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.0.0",
+    "tailwind-merge": "^3.0.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "prisma": "7.10.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.9.0"
+  }
+}
